@@ -2,72 +2,107 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Under Maintenance | reviews.com</title>
-
-  <!-- SEO & Bots -->
-  <meta name="robots" content="noindex,nofollow">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Under Maintenance | reviews.confiz.com</title>
 
-  <!-- Simple Styling -->
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
   <style>
+    /* Reset & body */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      margin: 0;
-      padding: 0;
-      background: #f4f6f8;
-      font-family: Arial, Helvetica, sans-serif;
+      font-family: 'Roboto', sans-serif;
+      background: #f9fafc;
       color: #333;
       display: flex;
-      justify-content: center;
       align-items: center;
-      height: 100vh;
+      justify-content: center;
+      min-height: 100vh;
       text-align: center;
     }
 
+    /* Container */
     .container {
-      background: #ffffff;
-      padding: 40px;
+      background: #fff;
+      padding: 50px 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.1);
       max-width: 500px;
-      border-radius: 10px;
-      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      width: 90%;
+    }
+
+    .icon {
+      font-size: 60px;
+      margin-bottom: 20px;
+      color: #f39c12;
     }
 
     h1 {
       font-size: 28px;
-      margin-bottom: 10px;
+      margin-bottom: 15px;
     }
 
     p {
       font-size: 16px;
       line-height: 1.6;
-    }
-
-    .icon {
-      font-size: 48px;
-      margin-bottom: 20px;
+      margin-bottom: 10px;
     }
 
     .footer {
-      margin-top: 20px;
+      margin-top: 25px;
       font-size: 13px;
       color: #777;
     }
+
+    /* Optional: countdown timer style */
+    .countdown {
+      font-weight: 700;
+      margin-top: 15px;
+      color: #f39c12;
+      font-size: 18px;
+    }
   </style>
 </head>
-
 <body>
   <div class="container">
     <div class="icon">🚧</div>
     <h1>Website Under Maintenance</h1>
-    <p>
-      <strong>rs.reviews.com</strong> is currently undergoing scheduled maintenance.
-    </p>
-    <p>
-      We’re working to improve your experience.<br>
-      Please check back soon.
-    </p>
-    <div class="footer">
-      © 2026 reviews.com
-    </div>
+    <p><strong>reviews.confiz.com</strong> is currently undergoing scheduled maintenance.</p>
+    <p>We’re working to improve your experience. Please check back soon!</p>
+
+    <!-- Optional countdown timer -->
+    <!-- <div class="countdown" id="countdown"></div> -->
+
+    <div class="footer">© 2026 reviews.confiz.com</div>
   </div>
+
+  <!-- Optional countdown timer script -->
+  <!--
+  <script>
+    // Set target date
+    const targetDate = new Date("Jan 10, 2026 12:00:00").getTime();
+    const countdownEl = document.getElementById("countdown");
+
+    function updateCountdown() {
+      const now = new Date().getTime();
+      const distance = targetDate - now;
+      if (distance < 0) {
+        countdownEl.innerHTML = "We're back online!";
+        clearInterval(interval);
+        return;
+      }
+      const days = Math.floor(distance / (1000*60*60*24));
+      const hours = Math.floor((distance % (1000*60*60*24))/(1000*60*60));
+      const minutes = Math.floor((distance % (1000*60*60))/(1000*60));
+      const seconds = Math.floor((distance % (1000*60))/1000);
+      countdownEl.innerHTML = days+"d "+hours+"h "+minutes+"m "+seconds+"s";
+    }
+
+    const interval = setInterval(updateCountdown, 1000);
+    updateCountdown();
+  </script>
+  -->
 </body>
 </html>
